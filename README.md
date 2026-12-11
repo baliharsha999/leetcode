@@ -58,4 +58,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/baliharsha999/leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+## Two Pointers
+|  |
+| ------- |
+| [3983-subsequence-after-one-replacement](https://github.com/baliharsha999/leetcode/tree/master/3983-subsequence-after-one-replacement) |
+## String
+|  |
+| ------- |
+| [3983-subsequence-after-one-replacement](https://github.com/baliharsha999/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 <!---LeetCode Topics End-->
